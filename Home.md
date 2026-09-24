@@ -95,7 +95,7 @@ Resources:
             Action:
               - 's3:GetObject'
               - 's3:PutObject'
-              - 's3:ListBucket'
+              - 's3:List*'
             Resource:
               - !Sub 'arn:aws:s3:::practica5-endpoint-test-*'
               - !Sub 'arn:aws:s3:::practica5-endpoint-test-*/*'
